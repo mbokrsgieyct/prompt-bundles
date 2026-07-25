@@ -1,0 +1,10 @@
+{
+  "separator": " ",
+  "show_git": true,
+  "show_exit": true,
+  "exit_ok": "ok",
+  "exit_bad": "err",
+  "branch_icon": "git:",
+  "prompt_symbol": "$",
+  "max_branch_length": 20
+}
