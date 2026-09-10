@@ -6,5 +6,5 @@
   "exit_bad": "err",
   "branch_icon": "git:",
   "prompt_symbol": "$",
-  "max_branch_length": 20
+  "max_branch_length": 24
 }
